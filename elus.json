@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-25T14:15:54.818690+00:00",
+  "genere_le": "2026-12-01T22:28:44.154050+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -1433,14 +1433,6 @@
     },
     {
       "type": "depute",
-      "nom": "Vigier",
-      "prenom": "Philippe",
-      "parti": "Ensemble ! (majorité présidentielle)",
-      "profession": "Biologiste A.I.H.P.",
-      "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/vigier-philippe"
-    },
-    {
-      "type": "depute",
       "nom": "Thiériot",
       "prenom": "Jean-Louis",
       "parti": "Les Républicains",
@@ -2553,6 +2545,14 @@
     },
     {
       "type": "depute",
+      "nom": "Leclercq",
+      "prenom": "Laurent",
+      "parti": null,
+      "profession": "Cadre agricole",
+      "uri_hatvp": null
+    },
+    {
+      "type": "depute",
       "nom": "Liso",
       "prenom": "Brigitte",
       "parti": "Ensemble ! (majorité présidentielle)",
@@ -3403,7 +3403,7 @@
       "type": "depute",
       "nom": "Bovet",
       "prenom": "Jorys",
-      "parti": "Rassemblement national",
+      "parti": null,
       "profession": "Chauffeur-livreur",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bovet-jorys-24137"
     },

@@ -1,8 +1,89 @@
 {
-  "genere_le": "2026-11-28T12:56:15.100590+00:00",
+  "genere_le": "2026-12-01T22:29:06.300021+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
+    {
+      "uid": "DLR5L17N53771",
+      "titre": "Prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/prevenir_contrats_energie_occupations_illicites_17e"
+    },
+    {
+      "uid": "DLR5L17N55308",
+      "titre": "L’autonomie des collèges et des lycées",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/autonomie_colleges_lycees_17e"
+    },
+    {
+      "uid": "DLR5L17N55309",
+      "titre": "Reconnaître l'approche « Une seule santé »",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/reconnaitre_approche_une_seule_sante_17e"
+    },
+    {
+      "uid": "DLR5L17N55306",
+      "titre": "Renforcer la réponse pénale contre les narcotrafiquants",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_reponse_penale_narcotrafiquants_17e"
+    },
+    {
+      "uid": "DLR5L17N51430",
+      "titre": "Instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+      "procedure": "Projet ou proposition de loi constitutionnelle",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instauration_regle_or_retour_equilibre_fipus"
+    },
+    {
+      "uid": "DLR5L17N55305",
+      "titre": "Créer une amende de responsabilisation scolaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/creer_amende_responsabilisation_scolaire_17e"
+    },
+    {
+      "uid": "DLR5L17N54979",
+      "titre": "Simplifier le régime des nullités en procédure pénale",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_regime_nullites_17e"
+    },
+    {
+      "uid": "DLR5L17N53267",
+      "titre": "Améliorer l’accueil des gens du voyage au sein des collectivités locales et renforcer l’encadrement juridique des occupations illicites",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/ameliorer_accueil_gens_voyage_collectivites_locales_renforcer_encadrement_juridique_occupations_illicites_17e"
+    },
+    {
+      "uid": "DLR5L17N55307",
+      "titre": "Pour que toute amende soit payée",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_payer_toute_amende_17e"
+    },
     {
       "uid": "DLR5L17N54344",
       "titre": "Projet de loi relatif à la régulation de l'enseignement supérieur privé",
@@ -20,6 +101,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-16T21:30:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140"
+    },
+    {
+      "uid": "DLR5L17N54951",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+      "procedure": "Projet de loi de financement de la sécurité sociale",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-11T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
     },
     {
       "uid": "DLR5L17N54778",
@@ -103,22 +193,22 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instaurer_motion_censure_constructive_PPLC"
     },
     {
-      "uid": "DLR5L17N53456",
-      "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+      "uid": "DLR5L17N53159",
+      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
       "procedure": "Proposition de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
       "derniere_activite": "2026-12-08T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
     },
     {
-      "uid": "DLR5L17N54951",
-      "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-      "procedure": "Projet de loi de financement de la sécurité sociale",
+      "uid": "DLR5L17N53279",
+      "titre": "Mettre fin au devoir conjugal",
+      "procedure": "Proposition de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
       "derniere_activite": "2026-12-08T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e"
     },
     {
       "uid": "DLR5L17N50645",
@@ -301,6 +391,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_les_interdictions_de_detenir_un_animal_par_la_creation_d_un_fichier_national_17e"
     },
     {
+      "uid": "DLR5L17N51962",
+      "titre": "Exercer l’accès à l’emploi, pérenniser et étendre progressivement l’expérimentation Territoires zéro chômeur longue durée comme solution de retour à l’emploi pour les personnes privées durablement d’emploi",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "promulguee",
+      "date_promulgation": "2026-11-30T00:00:00.000+01:00",
+      "derniere_activite": "2026-11-30T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/acces_emploi_experimentation_tzcld_17"
+    },
+    {
       "uid": "DLR5L17N53339",
       "titre": "Limiter à deux ans le versement du revenu de solidarité active pour les personnes aptes à travailler",
       "procedure": "Proposition de loi ordinaire",
@@ -337,6 +436,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/responsabilite_penale_enfants_parents_17e"
     },
     {
+      "uid": "DLR5L17N51095",
+      "titre": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "promulguee",
+      "date_promulgation": "2026-11-27T00:00:00.000+01:00",
+      "derniere_activite": "2026-11-27T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51095"
+    },
+    {
       "uid": "DLR5L17N52293",
       "titre": "Suspendre les droits aux prestations et aux aides publiques pour les personnes reconnues coupables d’exactions lors de rassemblements ou de manifestations",
       "procedure": "Proposition de loi ordinaire",
@@ -364,13 +472,13 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_garantir_l_execution_effective_d_une_peine_minimale_des_la_premiere_condamnation_pour_violences_volontaires_17e"
     },
     {
-      "uid": "DLR5L17N53279",
-      "titre": "Mettre fin au devoir conjugal",
+      "uid": "DLR5L17N55332",
+      "titre": "Proposition de loi visant à sécuriser l'action des décideurs publics",
       "procedure": "Proposition de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
       "derniere_activite": "2026-11-26T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e"
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55332"
     },
     {
       "uid": "DLR5L17N55074",
@@ -436,24 +544,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/rendre_effective_interdiction_dissimuler_visage_17e"
     },
     {
-      "uid": "DLR5L17N55308",
-      "titre": "L’autonomie des collèges et des lycées",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/autonomie_colleges_lycees_17e"
-    },
-    {
-      "uid": "DLR5L17N55309",
-      "titre": "Reconnaître l'approche « Une seule santé »",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/reconnaitre_approche_une_seule_sante_17e"
-    },
-    {
       "uid": "DLR5L17N55310",
       "titre": "Garantir la liberté d’étudier et réprimer le blocage des établissements d’enseignement scolaire et supérieur",
       "procedure": "Proposition de loi ordinaire",
@@ -470,24 +560,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-24T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/autoriser_utilisation_lanceurs_ADN_synthetique_force_ordre_17e"
-    },
-    {
-      "uid": "DLR5L17N55306",
-      "titre": "Renforcer la réponse pénale contre les narcotrafiquants",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_reponse_penale_narcotrafiquants_17e"
-    },
-    {
-      "uid": "DLR5L17N55305",
-      "titre": "Créer une amende de responsabilisation scolaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/creer_amende_responsabilisation_scolaire_17e"
     },
     {
       "uid": "DLR5L17N55293",
@@ -515,6 +587,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-24T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55314"
+    },
+    {
+      "uid": "DLR5L17N50731",
+      "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
     },
     {
       "uid": "DLR5L17N55294",
@@ -652,15 +733,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_protection_eleves_harcelement_scolaire_17e"
     },
     {
-      "uid": "DLR5L17N55307",
-      "titre": "Pour que toute amende soit payée",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_payer_toute_amende_17e"
-    },
-    {
       "uid": "DLR5L17N55292",
       "titre": "S’assurer de l’exécution des peines financières prononcées à l’encontre de criminels et de délinquants",
       "procedure": "Proposition de loi ordinaire",
@@ -695,6 +767,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-20T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55317"
+    },
+    {
+      "uid": "DLR5L17N55333",
+      "titre": "Proposition de loi relative à la faculté pour les conseils régionaux de soutenir financièrement des collectivités territoriales en matière de prévention de la délinquance et de sécurité publique",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-11-20T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55333"
     },
     {
       "uid": "DLR5L17N55014",
@@ -733,15 +814,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
     },
     {
-      "uid": "DLR5L17N53159",
-      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
-    },
-    {
       "uid": "DLR5L17N54445",
       "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant",
       "procedure": "Proposition de loi ordinaire",
@@ -758,24 +830,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-19T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/interdiction_relations_commerciales_soutien_colonisation_17e"
-    },
-    {
-      "uid": "DLR5L17N51095",
-      "titre": "Proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N51095"
-    },
-    {
-      "uid": "DLR5L17N51962",
-      "titre": "Exercer l’accès à l’emploi, pérenniser et étendre progressivement l’expérimentation Territoires zéro chômeur longue durée comme solution de retour à l’emploi pour les personnes privées durablement d’emploi",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/acces_emploi_experimentation_tzcld_17"
     },
     {
       "uid": "DLR5L17N54989",
@@ -812,15 +866,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-17T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55281"
-    },
-    {
-      "uid": "DLR5L17N50731",
-      "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-17T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
     },
     {
       "uid": "DLR5L17N53699",
@@ -2792,15 +2837,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-10-06T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_creer_un_mecanisme_de_double_guichet_garantissant_une_indemnisation_juste_graduee_et_durable_des_sinistres_lies_au_retrait_gonflement_des_argiles_et_a_securiser_le_modele_de_prevention_du_bati_existant_17e"
-    },
-    {
-      "uid": "DLR5L17N54979",
-      "titre": "Simplifier le régime des nullités en procédure pénale",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-06T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_regime_nullites_17e"
     },
     {
       "uid": "DLR5L17N54971",
@@ -6880,15 +6916,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/encadrer_regroupements_pedagogiques_intercommunaux_garantir_egalite_acces_ecole_rural_17e"
     },
     {
-      "uid": "DLR5L17N53771",
-      "titre": "Prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-04-09T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/prevenir_contrats_energie_occupations_illicites_17e"
-    },
-    {
       "uid": "DLR5L17N53068",
       "titre": "Réguler l’installation des consignes automatiques de livraison dans les communes et à soutenir les commerces de proximité",
       "procedure": "Proposition de loi ordinaire",
@@ -7643,6 +7670,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-02-26T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53160"
+    },
+    {
+      "uid": "DLR5L17N53456",
+      "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-02-25T09:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
     },
     {
       "uid": "DLR5L17N53523",
@@ -9965,15 +10001,6 @@
       "date_promulgation": null,
       "derniere_activite": "2025-12-02T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/creer_crime_inceste_17e"
-    },
-    {
-      "uid": "DLR5L17N53267",
-      "titre": "Améliorer l’accueil des gens du voyage au sein des collectivités locales et renforcer l’encadrement juridique des occupations illicites",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2025-12-02T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/ameliorer_accueil_gens_voyage_collectivites_locales_renforcer_encadrement_juridique_occupations_illicites_17e"
     },
     {
       "uid": "DLR5L17N53286",
@@ -17831,15 +17858,6 @@
       "date_promulgation": null,
       "derniere_activite": "2025-02-04T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/pour_repression_occupations_illegales_amelioration_accueil_gens_voyage"
-    },
-    {
-      "uid": "DLR5L17N51430",
-      "titre": "Instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
-      "procedure": "Projet ou proposition de loi constitutionnelle",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2025-02-03T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instauration_regle_or_retour_equilibre_fipus"
     },
     {
       "uid": "DLR5L17N51421",
