@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-01T22:28:44.154050+00:00",
+  "genere_le": "2026-12-03T03:39:56.354407+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -2548,7 +2548,7 @@
       "nom": "Leclercq",
       "prenom": "Laurent",
       "parti": null,
-      "profession": "Cadre agricole",
+      "profession": "Cadre technique dans l'agriculture",
       "uri_hatvp": null
     },
     {
@@ -3403,7 +3403,7 @@
       "type": "depute",
       "nom": "Bovet",
       "prenom": "Jorys",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Chauffeur-livreur",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bovet-jorys-24137"
     },

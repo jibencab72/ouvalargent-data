@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-01T22:29:06.300021+00:00",
+  "genere_le": "2026-12-03T03:40:27.836115+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
@@ -193,40 +193,13 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instaurer_motion_censure_constructive_PPLC"
     },
     {
-      "uid": "DLR5L17N53159",
-      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-08T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
-    },
-    {
       "uid": "DLR5L17N53279",
       "titre": "Mettre fin au devoir conjugal",
       "procedure": "Proposition de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
-      "derniere_activite": "2026-12-08T00:00:00.000+01:00",
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e"
-    },
-    {
-      "uid": "DLR5L17N50645",
-      "titre": "Interdire la vente de chiens et de chats dans les foires et salons",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/interdire_vente_vente_chiens_chats_foire_salons"
-    },
-    {
-      "uid": "DLR5L17N53276",
-      "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/victimes_exposition_essais_nucleaires_ameliorer_indemnisation_17e"
     },
     {
       "uid": "DLR5L16N46821",
@@ -254,15 +227,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-04T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/reconnaitre_politique_nationale_adaptation_changement_climatique_adapter_mecanismes_assurance_17e"
-    },
-    {
-      "uid": "DLR5L17N55079",
-      "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e"
     },
     {
       "uid": "DLR5L17N55141",
@@ -355,6 +319,123 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54703"
     },
     {
+      "uid": "DLR5L17N50645",
+      "titre": "Interdire la vente de chiens et de chats dans les foires et salons",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/interdire_vente_vente_chiens_chats_foire_salons"
+    },
+    {
+      "uid": "DLR5L17N55122",
+      "titre": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
+    },
+    {
+      "uid": "DLR5L17N54608",
+      "titre": "La relance et la décentralisation du logement",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
+    },
+    {
+      "uid": "DLR5L17N52977",
+      "titre": "Nationalisation d'ArcelorMittal France",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/nationalisation_arcelormittal_2025"
+    },
+    {
+      "uid": "DLR5L17N55204",
+      "titre": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55204"
+    },
+    {
+      "uid": "DLR5L17N53743",
+      "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie dans le domaine de la sécurité sociale",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moldavie_securite_sociale"
+    },
+    {
+      "uid": "DLR5L17N55079",
+      "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e"
+    },
+    {
+      "uid": "DLR5L17N53276",
+      "titre": "Reconnaître les victimes de l'exposition aux essais nucléaires français et améliorer leur indemnisation",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T12:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/victimes_exposition_essais_nucleaires_ameliorer_indemnisation_17e"
+    },
+    {
+      "uid": "DLR5L17N54724",
+      "titre": "Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/favoriser_travail_continu_journee_commande_publique_ameliorer_conditions_domaine_social_emploi_17e"
+    },
+    {
+      "uid": "DLR5L17N55340",
+      "titre": "Proposition de loi organique rétablir l'affectation d'une partie du produit de la taxe sur les billets d'avion et de la taxe sur les transactions financières au financement de la solidarité internationale",
+      "procedure": "Projet ou proposition de loi organique",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55340"
+    },
+    {
+      "uid": "DLR5L16N46185",
+      "titre": "Charge fiscale de la pension alimentaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/charge_fiscale_pension_alimentaire"
+    },
+    {
+      "uid": "DLR5L17N55071",
+      "titre": "Renforcer les interdictions de détenir un animal par la création d’un fichier national",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_les_interdictions_de_detenir_un_animal_par_la_creation_d_un_fichier_national_17e"
+    },
+    {
+      "uid": "DLR5L17N53616",
+      "titre": "Proposition de loi relative à la présence de distributeurs automatiques de billets dans les communes",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53616"
+    },
+    {
       "uid": "DLR5L17N55084",
       "titre": "Moderniser les communications d’urgence",
       "procedure": "Proposition de loi ordinaire",
@@ -373,22 +454,13 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/meilleure_equite_pension_alimentaire_familles_monoparentales_17e"
     },
     {
-      "uid": "DLR5L17N54724",
-      "titre": "Favoriser le travail en continu et en journée via la commande publique afin d'améliorer les conditions relatives au domaine social et à l'emploi",
+      "uid": "DLR5L17N55338",
+      "titre": "Proposition de loi visant à interdire l'usage des gaz incapacitants dans le cadre du maintien de l'ordre public",
       "procedure": "Proposition de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
-      "derniere_activite": "2026-11-30T15:45:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/favoriser_travail_continu_journee_commande_publique_ameliorer_conditions_domaine_social_emploi_17e"
-    },
-    {
-      "uid": "DLR5L17N55071",
-      "titre": "Renforcer les interdictions de détenir un animal par la création d’un fichier national",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-30T15:45:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_les_interdictions_de_detenir_un_animal_par_la_creation_d_un_fichier_national_17e"
+      "derniere_activite": "2026-11-30T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55338"
     },
     {
       "uid": "DLR5L17N51962",
@@ -643,15 +715,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/alleger_reunion_cse_entreprises_17e"
     },
     {
-      "uid": "DLR5L17N54608",
-      "titre": "La relance et la décentralisation du logement",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
-    },
-    {
       "uid": "DLR5L17N55299",
       "titre": "Renforcer la démocratie de proximité et le soutien aux comités de quartier",
       "procedure": "Proposition de loi ordinaire",
@@ -812,6 +875,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-19T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    },
+    {
+      "uid": "DLR5L17N53159",
+      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
     },
     {
       "uid": "DLR5L17N54445",
@@ -1426,15 +1498,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53359"
     },
     {
-      "uid": "DLR5L17N55204",
-      "titre": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-28T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55204"
-    },
-    {
       "uid": "DLR5L17N55209",
       "titre": "Proposition de loi visant à reconnaître et sécuriser le métier de médiateur en santé",
       "procedure": "Proposition de loi ordinaire",
@@ -1964,15 +2027,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-10-14T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_reduire_risques_sanitaires_lies_aux_contaminations_au_cadmium_dans_alimentation_17e"
-    },
-    {
-      "uid": "DLR5L17N55122",
-      "titre": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-14T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
     },
     {
       "uid": "DLR5L17N54842",
@@ -2981,15 +3035,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-10-05T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/etendre_membres_Gouvernement_interdiction_cumul_fonction_executive_locale_17e"
-    },
-    {
-      "uid": "DLR5L17N53743",
-      "titre": "Projet de loi autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République de Moldavie dans le domaine de la sécurité sociale",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-05T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moldavie_securite_sociale"
     },
     {
       "uid": "DLR5L17N54956",
@@ -5222,15 +5267,6 @@
       "date_promulgation": "2026-06-12T00:00:00.000+02:00",
       "derniere_activite": "2026-06-12T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/responsabilite_indemnisation_chlordecone"
-    },
-    {
-      "uid": "DLR5L17N52977",
-      "titre": "Nationalisation d'ArcelorMittal France",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-06-11T10:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/nationalisation_arcelormittal_2025"
     },
     {
       "uid": "DLR5L17N51909",
@@ -8768,15 +8804,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-01-20T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53292"
-    },
-    {
-      "uid": "DLR5L17N53616",
-      "titre": "Proposition de loi relative à la présence de distributeurs automatiques de billets dans les communes",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-01-20T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53616"
     },
     {
       "uid": "DLR5L17N53556",
