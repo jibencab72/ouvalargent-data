@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T03:40:27.836115+00:00",
+  "genere_le": "2026-12-04T05:13:46.963122+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
@@ -202,6 +202,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e"
     },
     {
+      "uid": "DLR5L17N53456",
+      "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-07T12:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
+    },
+    {
       "uid": "DLR5L16N46821",
       "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
       "procedure": "Proposition de loi ordinaire",
@@ -209,15 +218,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-04T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L16N46821"
-    },
-    {
-      "uid": "DLR5L17N51549",
-      "titre": "Création d’un ordre national des audioprothésistes",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/ordre_national_audioprothesistes"
     },
     {
       "uid": "DLR5L17N53067",
@@ -259,10 +259,19 @@
       "uid": "DLR5L17N54858",
       "titre": "Renforcer le droit de retrait en période de canicule et instaurer un congé climatique",
       "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
+      "statut": "retiree",
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/droit_retrait_canicule_conge_climatique_17e"
+    },
+    {
+      "uid": "DLR5L17N51453",
+      "titre": "Simplifier l'ouverture des débits de boisson en zone rurale",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_ouverture_debits_boissons_zones_rurales_17e"
     },
     {
       "uid": "DLR5L17N54448",
@@ -274,6 +283,33 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/reparation_prejudices_resultant_traite_et_esclavage_17e"
     },
     {
+      "uid": "DLR5L17N54372",
+      "titre": "Projet de loi relatif à la protection des enfants",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_de_loi_relatif_a_la_protection_des_enfants"
+    },
+    {
+      "uid": "DLR5L17N54445",
+      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moderniser_fonctionnement_titre_restaurant_17e"
+    },
+    {
+      "uid": "DLR5L17N51518",
+      "titre": "Valoriser la réserve communale de sécurité civile",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/valoriser_reserve_communale_securite_civile2"
+    },
+    {
       "uid": "DLR5L17N53375",
       "titre": "Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
       "procedure": "Projet ou proposition de loi constitutionnelle",
@@ -283,10 +319,19 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/consacrer_exclusivite_revision_constitutionnelle_procedure_article_89_Constitution_17e"
     },
     {
+      "uid": "DLR5L17N54608",
+      "titre": "La relance et la décentralisation du logement",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
+    },
+    {
       "uid": "DLR5L17N55143",
       "titre": "Faire contribuer davantage les héritiers les plus fortunés",
       "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
+      "statut": "retiree",
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_faire_contribuer_davantage_les_heritiers_les_plus_fortunes_17e"
@@ -304,10 +349,28 @@
       "uid": "DLR5L16N47217",
       "titre": "Mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
       "procedure": "Proposition de loi ordinaire",
-      "statut": "rejetee",
+      "statut": "en_cours",
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/indemniser_gonflement_argile"
+    },
+    {
+      "uid": "DLR5L17N53699",
+      "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53699"
+    },
+    {
+      "uid": "DLR5L17N55079",
+      "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e"
     },
     {
       "uid": "DLR5L17N54703",
@@ -328,6 +391,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/interdire_vente_vente_chiens_chats_foire_salons"
     },
     {
+      "uid": "DLR5L17N51549",
+      "titre": "Création d’un ordre national des audioprothésistes",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/ordre_national_audioprothesistes"
+    },
+    {
       "uid": "DLR5L17N55122",
       "titre": "Projet de loi portant diverses dispositions relatives au secteur nucléaire",
       "procedure": "Projet de loi ordinaire",
@@ -335,15 +407,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-02T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
-    },
-    {
-      "uid": "DLR5L17N54608",
-      "titre": "La relance et la décentralisation du logement",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
     },
     {
       "uid": "DLR5L17N52977",
@@ -371,15 +434,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-02T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moldavie_securite_sociale"
-    },
-    {
-      "uid": "DLR5L17N55079",
-      "titre": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e"
     },
     {
       "uid": "DLR5L17N53276",
@@ -886,15 +940,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
     },
     {
-      "uid": "DLR5L17N54445",
-      "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moderniser_fonctionnement_titre_restaurant_17e"
-    },
-    {
       "uid": "DLR5L17N54718",
       "titre": "L’interdiction de relations commerciales contribuant, par aide ou assistance, à la politique de colonisation dans le Territoire palestinien occupé et dans le Territoire syrien occupé des hauteurs du Golan",
       "procedure": "Proposition de loi ordinaire",
@@ -938,15 +983,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-17T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55281"
-    },
-    {
-      "uid": "DLR5L17N53699",
-      "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-16T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53699"
     },
     {
       "uid": "DLR5L17N55290",
@@ -1208,24 +1244,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-05T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54628"
-    },
-    {
-      "uid": "DLR5L17N54372",
-      "titre": "Projet de loi relatif à la protection des enfants",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-05T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_de_loi_relatif_a_la_protection_des_enfants"
-    },
-    {
-      "uid": "DLR5L17N51518",
-      "titre": "Valoriser la réserve communale de sécurité civile",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-05T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/valoriser_reserve_communale_securite_civile2"
     },
     {
       "uid": "DLR5L17N55224",
@@ -1721,15 +1739,6 @@
       "date_promulgation": "2026-10-26T00:00:00.000+01:00",
       "derniere_activite": "2026-10-26T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54096"
-    },
-    {
-      "uid": "DLR5L17N51453",
-      "titre": "Simplifier l'ouverture des débits de boisson en zone rurale",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-23T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_ouverture_debits_boissons_zones_rurales_17e"
     },
     {
       "uid": "DLR5L17N55194",
@@ -7706,15 +7715,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-02-26T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53160"
-    },
-    {
-      "uid": "DLR5L17N53456",
-      "titre": "Proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-02-25T09:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
     },
     {
       "uid": "DLR5L17N53523",

@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T03:39:56.354407+00:00",
+  "genere_le": "2026-12-04T05:13:27.341370+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -2549,7 +2549,7 @@
       "prenom": "Laurent",
       "parti": null,
       "profession": "Cadre technique dans l'agriculture",
-      "uri_hatvp": null
+      "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/leclercq-laurent-25968"
     },
     {
       "type": "depute",
@@ -2589,7 +2589,7 @@
       "prenom": "David",
       "parti": null,
       "profession": "Infirmier",
-      "uri_hatvp": null
+      "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/duizidou-agest-david-33017"
     },
     {
       "type": "depute",

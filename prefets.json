@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-28T12:56:25.418961+00:00",
+  "genere_le": "2026-12-04T05:14:04.912527+00:00",
   "source": "api-lannuaire.service-public.fr (DILA, Premier ministre)",
   "prefets": [
     {
@@ -306,13 +306,13 @@
       "code_departement": "25",
       "nom_departement": "Doubs",
       "civilite": "M.",
-      "prenom": "Rémi",
-      "nom": "BASTILLE",
+      "prenom": "Jean-Christophe",
+      "nom": "BOUVIER",
       "fonction": "Préfet",
-      "grade": "",
-      "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048939410",
-      "libelle_nomination_jorf": "JORF n°0010 du 13 janvier 2024",
-      "date_maj_source": "2026-06-26T09:35:45+00:00"
+      "grade": "administrateur de l'État",
+      "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055177821",
+      "libelle_nomination_jorf": "JORF n°0282 du 3 décembre 2026",
+      "date_maj_source": "2026-12-03T08:57:09+00:00"
     },
     {
       "code_departement": "26",
@@ -420,19 +420,19 @@
       "grade": "administrateur de l'État",
       "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052009959",
       "libelle_nomination_jorf": "JORF n°0176 du 31 juillet 2025",
-      "date_maj_source": "2026-09-08T09:35:20+00:00"
+      "date_maj_source": "2026-12-03T09:05:01+00:00"
     },
     {
       "code_departement": "973",
       "nom_departement": "Guyane",
-      "civilite": "M.",
-      "prenom": "Antoine",
-      "nom": "POUSSIER",
+      "civilite": null,
+      "prenom": null,
+      "nom": null,
       "fonction": "Préfet de la région Guyane, préfet de la Guyane",
-      "grade": "",
-      "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047836319",
-      "libelle_nomination_jorf": "JORF n°0162 du 14 juillet 2023",
-      "date_maj_source": "2026-11-05T11:30:29+00:00"
+      "grade": null,
+      "lien_nomination_jorf": null,
+      "libelle_nomination_jorf": null,
+      "date_maj_source": "2026-12-03T09:00:09+00:00"
     },
     {
       "code_departement": "68",
