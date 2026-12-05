@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-04T05:13:27.341370+00:00",
+  "genere_le": "2026-12-05T13:10:21.788493+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -443,7 +443,7 @@
       "type": "depute",
       "nom": "Hervieu",
       "prenom": "Catherine",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Psychologue scolaire",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/hervieu-catherine"
     },
@@ -451,7 +451,7 @@
       "type": "depute",
       "nom": "Voynet",
       "prenom": "Dominique",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Médecin",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/voynet-dominique-8816"
     },
@@ -507,7 +507,7 @@
       "type": "depute",
       "nom": "Regol",
       "prenom": "Sandra",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "(85) - Personne diverse sans activité professionnelle de moins de 60 ans (sauf r",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/regol-sandra-24199"
     },
@@ -547,7 +547,7 @@
       "type": "depute",
       "nom": "Bernadeau",
       "prenom": "Marie-Sophie",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Professeure de danse",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bernadeau-marie-sophie-31635"
     },
@@ -603,7 +603,7 @@
       "type": "depute",
       "nom": "Girard",
       "prenom": "Damien",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(38) - Ingénieur et cadre technique d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/girard-damien-27427"
     },
@@ -651,7 +651,7 @@
       "type": "depute",
       "nom": "Delannoy",
       "prenom": "Sandra",
-      "parti": "Rassemblement national",
+      "parti": "Non rattaché(s)",
       "profession": "(21) - Artisan",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/delannoy-sandra-27339"
     },
@@ -667,7 +667,7 @@
       "type": "depute",
       "nom": "Hadj-Mimoune",
       "prenom": "Melouka",
-      "parti": null,
+      "parti": "Parti socialiste",
       "profession": "Assistante familiale",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/hadj-mimoune-melouka-19320"
     },
@@ -675,7 +675,7 @@
       "type": "depute",
       "nom": "Garin",
       "prenom": "Marie-Charlotte",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Collaboratrice politique en collectivité locale",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/garin-marie-charlotte-24147"
     },
@@ -787,7 +787,7 @@
       "type": "depute",
       "nom": "Thierry",
       "prenom": "Nicolas",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Consultant en développement durable",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/thierry-nicolas"
     },
@@ -987,7 +987,7 @@
       "type": "depute",
       "nom": "Gérard",
       "prenom": "Éric",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Pharmacien",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gerard-eric-4026"
     },
@@ -1123,7 +1123,7 @@
       "type": "depute",
       "nom": "Peytavie",
       "prenom": "Sébastien",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Profession intermédiaire de la santé et du travail social",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/peytavie-sebastien-24183"
     },
@@ -1195,7 +1195,7 @@
       "type": "depute",
       "nom": "Dellong Meng",
       "prenom": "Catherine",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Cadre territoriale de la fonction publique retraitée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/dellong-meng-catherine-30332"
     },
@@ -1235,7 +1235,7 @@
       "type": "depute",
       "nom": "Bentorki",
       "prenom": "Shéhérazade",
-      "parti": null,
+      "parti": "La France Insoumise",
       "profession": "Collaboratrice parlementaire",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bentorki-sheherazade-30307"
     },
@@ -1323,7 +1323,7 @@
       "type": "depute",
       "nom": "Guillerm",
       "prenom": "Carole",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Conseillère ministérielle",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/guillerm-carole-24466"
     },
@@ -1331,7 +1331,7 @@
       "type": "depute",
       "nom": "Arrighi",
       "prenom": "Christine",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Ancien cadre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/arrighi-christine-24260"
     },
@@ -1467,7 +1467,7 @@
       "type": "depute",
       "nom": "Lucas-Lundy",
       "prenom": "Benjamin",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "(85) - Personne diverse sans activité professionnelle de moins de 60 ans (sauf r",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/lucas-lundy-benjamin-24256"
     },
@@ -1555,7 +1555,7 @@
       "type": "depute",
       "nom": "Fiol",
       "prenom": "Muriel",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Médecin",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/fiol-muriel-32760"
     },
@@ -2003,7 +2003,7 @@
       "type": "depute",
       "nom": "Ben Cheikh",
       "prenom": "Karim",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/ben-cheikh-karim-24152"
     },
@@ -2027,7 +2027,7 @@
       "type": "depute",
       "nom": "Roumégas",
       "prenom": "Jean-Louis",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Enseignant 1er deg.- Professeur d'école",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/roumegas-jean-louis"
     },
@@ -2091,7 +2091,7 @@
       "type": "depute",
       "nom": "Lahais",
       "prenom": "Tristan",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/lahais-tristan"
     },
@@ -2171,7 +2171,7 @@
       "type": "depute",
       "nom": "Taillé-Polian",
       "prenom": "Sophie",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/taille-polian-sophie"
     },
@@ -2251,7 +2251,7 @@
       "type": "depute",
       "nom": "Chazé",
       "prenom": "Cendrine",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Secrétaire de mairie",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/chaze-cendrine-30333"
     },
@@ -2283,7 +2283,7 @@
       "type": "depute",
       "nom": "Pochon",
       "prenom": "Marie",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Responsable associative",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/pochon-marie-24145"
     },
@@ -2403,7 +2403,7 @@
       "type": "depute",
       "nom": "Bouloux",
       "prenom": "Chantal",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Retraitée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bouloux-chantal-24618"
     },
@@ -2499,7 +2499,7 @@
       "type": "depute",
       "nom": "Tavernier",
       "prenom": "Boris",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/tavernier-boris-27461"
     },
@@ -2587,7 +2587,7 @@
       "type": "depute",
       "nom": "Duizidou-Agest",
       "prenom": "David",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Infirmier",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/duizidou-agest-david-33017"
     },
@@ -2739,7 +2739,7 @@
       "type": "depute",
       "nom": "Laernoes",
       "prenom": "Julie",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Ancien cadre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/laernoes-julie-17811"
     },
@@ -2787,7 +2787,7 @@
       "type": "depute",
       "nom": "Fournier",
       "prenom": "Charles",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Consultant, formateur",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/fournier-charles"
     },
@@ -2843,7 +2843,7 @@
       "type": "depute",
       "nom": "End",
       "prenom": "Jérôme",
-      "parti": null,
+      "parti": "Union des démocrates européens, centristes et indépendants",
       "profession": "Chargé de mission et d'études",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/end-jerome-20268"
     },
@@ -2955,7 +2955,7 @@
       "type": "depute",
       "nom": "Castor",
       "prenom": "Jean-Victor",
-      "parti": "Mouvement de décolonisation et d'émancipation sociale",
+      "parti": "Parti communiste français",
       "profession": "Cadre technique d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/castor-jean-victor-24289"
     },
@@ -2963,7 +2963,7 @@
       "type": "depute",
       "nom": "Gervais",
       "prenom": "Sabine",
-      "parti": null,
+      "parti": "Alliance centriste",
       "profession": "Infirmière puéricultrice",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gervais-sabine-30436"
     },
@@ -3035,7 +3035,7 @@
       "type": "depute",
       "nom": "Fruchon",
       "prenom": "Alix",
-      "parti": "Non rattaché(s)",
+      "parti": "Union des démocrates européens, centristes et indépendants",
       "profession": "Juriste",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/fruchon-alix-29923"
     },
@@ -3067,7 +3067,7 @@
       "type": "depute",
       "nom": "Belluco",
       "prenom": "Lisa",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/belluco-lisa-19824"
     },
@@ -3107,7 +3107,7 @@
       "type": "depute",
       "nom": "Bonnet",
       "prenom": "Arnaud",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(34) - Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bonnet-arnaud-27515"
     },
@@ -3115,7 +3115,7 @@
       "type": "depute",
       "nom": "Amirshahi",
       "prenom": "Pouria",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Cadre territorial de catégorie A",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/amirshahi-pouria"
     },
@@ -3523,7 +3523,7 @@
       "type": "depute",
       "nom": "Bregman",
       "prenom": "Dorine",
-      "parti": null,
+      "parti": "Parti socialiste",
       "profession": "Consultante en participation citoyenne",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bregman-dorine-30322"
     },
@@ -3611,7 +3611,7 @@
       "type": "depute",
       "nom": "Sebaihi",
       "prenom": "Sabrina",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Profession libérale",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/sebaihi-sabrina-24197"
     },
@@ -3643,7 +3643,7 @@
       "type": "depute",
       "nom": "Duplessy",
       "prenom": "Emmanuel",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(33) - Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/duplessy-emmanuel-27499"
     },
@@ -3667,7 +3667,7 @@
       "type": "depute",
       "nom": "Chaumeil",
       "prenom": "Bernard",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Directeur des relations institutionnelles",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/chaumeil-bernard-30434"
     },
@@ -3739,7 +3739,7 @@
       "type": "depute",
       "nom": "Ozenne",
       "prenom": "Julie",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "(38) - Ingénieur et cadre technique d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/ozenne-julie-27478"
     },
@@ -3795,7 +3795,7 @@
       "type": "depute",
       "nom": "Cestrières",
       "prenom": "Pauline",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Agricultrice",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/cestrieres-pauline-30435"
     },
@@ -3859,7 +3859,7 @@
       "type": "depute",
       "nom": "Gustave",
       "prenom": "Steevy",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(35) - Profession de l'information, des arts et des spectacles",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gustave-steevy-27433"
     },
@@ -3931,7 +3931,7 @@
       "type": "depute",
       "nom": "Carteron",
       "prenom": "Danièle",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Cheffe d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/carteron-daniele-28147"
     },
@@ -3947,7 +3947,7 @@
       "type": "depute",
       "nom": "Bodart",
       "prenom": "Jean",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Retraité de la sidérurgie",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bodart-jean-26759"
     },
@@ -4027,7 +4027,7 @@
       "type": "depute",
       "nom": "Delyon",
       "prenom": "Isabelle",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Expert-Comptable retraitée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/delyon-isabelle-32961"
     },
@@ -4155,7 +4155,7 @@
       "type": "depute",
       "nom": "Bony",
       "prenom": "Jean-Yves",
-      "parti": "Non rattaché(s)",
+      "parti": "Union des démocrates européens, centristes et indépendants",
       "profession": "Exploitant agricole",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bony-jean-yves-1013"
     },
@@ -4163,7 +4163,7 @@
       "type": "depute",
       "nom": "Becht",
       "prenom": "Olivier",
-      "parti": "Ensemble ! (majorité présidentielle)",
+      "parti": "Alliance centriste",
       "profession": "Magistrat",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/becht-olivier"
     },
@@ -4187,7 +4187,7 @@
       "type": "depute",
       "nom": "Balage El Mariky",
       "prenom": "Léa",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/balage-el-mariky-lea-27449"
     },
@@ -4203,7 +4203,7 @@
       "type": "depute",
       "nom": "Gilhet",
       "prenom": "Benoit",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Chef d'équipe dans le secteur du transport",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gilhet-benoit-32905"
     },
@@ -4235,7 +4235,7 @@
       "type": "depute",
       "nom": "Biteau",
       "prenom": "Benoît",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(12) - Agriculteur sur moyenne exploitation",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/biteau-benoit-9623"
     },
@@ -4243,7 +4243,7 @@
       "type": "depute",
       "nom": "Batho",
       "prenom": "Delphine",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Cadre territorial",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/batho-delphine"
     },
@@ -4275,7 +4275,7 @@
       "type": "depute",
       "nom": "Raux",
       "prenom": "Jean-Claude",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/raux-jean-claude-24342"
     },
@@ -4339,7 +4339,7 @@
       "type": "depute",
       "nom": "Sas",
       "prenom": "Eva",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Cadre supérieur du secteur privé",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/sas-eva"
     },
@@ -4387,7 +4387,7 @@
       "type": "depute",
       "nom": "Bonnefoy",
       "prenom": "Jean-Yves",
-      "parti": null,
+      "parti": "Les Républicains",
       "profession": "Artisan Coiffeur",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bonnefoy-jean-yves-751"
     },
@@ -4451,7 +4451,7 @@
       "type": "depute",
       "nom": "Gardet",
       "prenom": "Laurence",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Commerçante",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gardet-laurence-32906"
     },
@@ -4523,7 +4523,7 @@
       "type": "depute",
       "nom": "Bonnet",
       "prenom": "Nicolas",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "(38) - Ingénieur et cadre technique d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/bonnet-nicolas-17262"
     },
@@ -4643,7 +4643,7 @@
       "type": "depute",
       "nom": "Iordanoff",
       "prenom": "Jérémie",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Artiste-peintre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/iordanoff-jeremie-24286"
     },
@@ -4723,7 +4723,7 @@
       "type": "depute",
       "nom": "Brun",
       "prenom": "Philippe",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Magistrat administratif",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/brun-philippe-24275"
     },
@@ -4819,7 +4819,7 @@
       "type": "depute",
       "nom": "Chatelain",
       "prenom": "Cyrielle",
-      "parti": "Les Écologistes - EELV",
+      "parti": "Les Écologistes",
       "profession": "Collaboratrice de cabinet",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/chatelain-cyrielle-24303"
     },
@@ -4827,7 +4827,7 @@
       "type": "depute",
       "nom": "Rousseau",
       "prenom": "Sandrine",
-      "parti": "Les Écologistes - EELV",
+      "parti": null,
       "profession": "Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/rousseau-sandrine-24202"
     },

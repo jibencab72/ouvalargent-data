@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-04T05:13:46.963122+00:00",
+  "genere_le": "2026-12-05T13:10:41.356959+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
@@ -99,7 +99,7 @@
       "procedure": "Projet de loi ordinaire",
       "statut": "en_cours",
       "date_promulgation": null,
-      "derniere_activite": "2026-12-16T21:30:00.000+01:00",
+      "derniere_activite": "2026-12-15T16:30:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140"
     },
     {
@@ -211,6 +211,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53456"
     },
     {
+      "uid": "DLR5L17N53159",
+      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-07T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
+    },
+    {
       "uid": "DLR5L16N46821",
       "titre": "Proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
       "procedure": "Proposition de loi ordinaire",
@@ -218,6 +227,24 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-04T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L16N46821"
+    },
+    {
+      "uid": "DLR5L17N54608",
+      "titre": "La relance et la décentralisation du logement",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
+    },
+    {
+      "uid": "DLR5L17N55141",
+      "titre": "Protéger nos forêts en encadrant les coupes rases",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "retiree",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-04T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_foret_encadrant_coupes_rases_17e"
     },
     {
       "uid": "DLR5L17N53067",
@@ -229,15 +256,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/reconnaitre_politique_nationale_adaptation_changement_climatique_adapter_mecanismes_assurance_17e"
     },
     {
-      "uid": "DLR5L17N55141",
-      "titre": "Protéger nos forêts en encadrant les coupes rases",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-03T08:45:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_foret_encadrant_coupes_rases_17e"
-    },
-    {
       "uid": "DLR5L17N55144",
       "titre": "Créer un grand parc social d'un million d'automobiles électriques à loyer modéré",
       "procedure": "Proposition de loi ordinaire",
@@ -245,15 +263,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T08:45:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_creer_un_grand_parc_social_d_un_million_d_automobiles_a_loyer_modere_17e"
-    },
-    {
-      "uid": "DLR5L17N55127",
-      "titre": "Instaurer un plan décennal de rénovation du bâti scolaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_instaurer_un_plan_decennal_de_renovation_du_bati_scolaire_17e"
     },
     {
       "uid": "DLR5L17N54858",
@@ -272,6 +281,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/simplifier_ouverture_debits_boissons_zones_rurales_17e"
+    },
+    {
+      "uid": "DLR5L17N55343",
+      "titre": "Proposition de loi visant à faciliter et à accélérer la reconstruction des habitations, des bâtiments professionnels et des équipements publics à la suite d'un sinistre de grande ampleur",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55343"
     },
     {
       "uid": "DLR5L17N54448",
@@ -310,24 +328,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/valoriser_reserve_communale_securite_civile2"
     },
     {
-      "uid": "DLR5L17N53375",
-      "titre": "Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
-      "procedure": "Projet ou proposition de loi constitutionnelle",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/consacrer_exclusivite_revision_constitutionnelle_procedure_article_89_Constitution_17e"
-    },
-    {
-      "uid": "DLR5L17N54608",
-      "titre": "La relance et la décentralisation du logement",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
-    },
-    {
       "uid": "DLR5L17N55143",
       "titre": "Faire contribuer davantage les héritiers les plus fortunés",
       "procedure": "Proposition de loi ordinaire",
@@ -335,6 +335,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_faire_contribuer_davantage_les_heritiers_les_plus_fortunes_17e"
+    },
+    {
+      "uid": "DLR5L17N55223",
+      "titre": "Projet de loi de finances de fin de gestion pour 2026",
+      "procedure": "Projet de loi de finances rectificative",
+      "statut": "promulguee",
+      "date_promulgation": "2026-12-03T00:00:00.000+01:00",
+      "derniere_activite": "2026-12-03T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFFG_2026"
     },
     {
       "uid": "DLR5L17N55142",
@@ -371,6 +380,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-03T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_autoriser_diagnostic_preimplantatoire_des_aneuploidies_au_benefice_des_couples_et_femmes_engagees_dans_une_demarche_d_assistance_medicale_a_la_procreation_17e"
+    },
+    {
+      "uid": "DLR5L17N55127",
+      "titre": "Instaurer un plan décennal de rénovation du bâti scolaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-02T09:30:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_instaurer_un_plan_decennal_de_renovation_du_bati_scolaire_17e"
     },
     {
       "uid": "DLR5L17N54703",
@@ -634,6 +652,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instances_representatives_francais_etablis_hors_France"
     },
     {
+      "uid": "DLR5L17N53375",
+      "titre": "Consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
+      "procedure": "Projet ou proposition de loi constitutionnelle",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-11-25T09:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/consacrer_exclusivite_revision_constitutionnelle_procedure_article_89_Constitution_17e"
+    },
+    {
       "uid": "DLR5L17N55318",
       "titre": "Projet de loi portant diverses dispositions d’adaptation au droit de l’Union européenne en matière économique, financière, énergétique, de consommation, de santé et de travail",
       "procedure": "Projet de loi ordinaire",
@@ -832,15 +859,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55315"
     },
     {
-      "uid": "DLR5L17N55223",
-      "titre": "Projet de loi de finances de fin de gestion pour 2026",
-      "procedure": "Projet de loi de finances rectificative",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFFG_2026"
-    },
-    {
       "uid": "DLR5L17N55311",
       "titre": "Renforcer la protection des élèves face au harcèlement scolaire",
       "procedure": "Proposition de loi ordinaire",
@@ -929,15 +947,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-19T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
-    },
-    {
-      "uid": "DLR5L17N53159",
-      "titre": "Proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53159"
     },
     {
       "uid": "DLR5L17N54718",
