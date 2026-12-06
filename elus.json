@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-05T13:10:21.788493+00:00",
+  "genere_le": "2026-12-06T13:06:25.725547+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -339,7 +339,7 @@
       "type": "depute",
       "nom": "Keloua Hachi",
       "prenom": "Fatiha",
-      "parti": "Parti socialiste",
+      "parti": "Les Écologistes",
       "profession": "Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/keloua-hachi-fatiha-24329"
     },
@@ -443,7 +443,7 @@
       "type": "depute",
       "nom": "Hervieu",
       "prenom": "Catherine",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Psychologue scolaire",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/hervieu-catherine"
     },
@@ -723,7 +723,7 @@
       "type": "depute",
       "nom": "Lubet",
       "prenom": "Marie-Philippe",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Retraitée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/lubet-marie-philippe-20471"
     },
@@ -883,7 +883,7 @@
       "type": "depute",
       "nom": "Marle",
       "prenom": "Pierre",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "Directeur d'école primaire (retraité)",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/marle-pierre-28145"
     },
@@ -931,7 +931,7 @@
       "type": "depute",
       "nom": "Liger",
       "prenom": "Thierry",
-      "parti": null,
+      "parti": "Les Républicains",
       "profession": "Chef d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/liger-thierry-22478"
     },
@@ -1403,7 +1403,7 @@
       "type": "depute",
       "nom": "Martin (Alpes-Maritimes)",
       "prenom": "Alexandra",
-      "parti": "Les Républicains",
+      "parti": "Union des démocrates européens, centristes et indépendants",
       "profession": "Employé civil et agent de service de la fonction publique",
       "uri_hatvp": null
     },
@@ -1467,7 +1467,7 @@
       "type": "depute",
       "nom": "Lucas-Lundy",
       "prenom": "Benjamin",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "(85) - Personne diverse sans activité professionnelle de moins de 60 ans (sauf r",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/lucas-lundy-benjamin-24256"
     },
@@ -1731,7 +1731,7 @@
       "type": "depute",
       "nom": "Martin (Gironde)",
       "prenom": "Alexandra",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Sans profession déclarée",
       "uri_hatvp": null
     },
@@ -2547,7 +2547,7 @@
       "type": "depute",
       "nom": "Leclercq",
       "prenom": "Laurent",
-      "parti": null,
+      "parti": "Non déclaré(s)",
       "profession": "Cadre technique dans l'agriculture",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/leclercq-laurent-25968"
     },
@@ -2739,7 +2739,7 @@
       "type": "depute",
       "nom": "Laernoes",
       "prenom": "Julie",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Ancien cadre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/laernoes-julie-17811"
     },
@@ -3203,7 +3203,7 @@
       "type": "depute",
       "nom": "Lemoine",
       "prenom": "Patricia",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "retraitée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/lemoine-patricia"
     },
@@ -3451,7 +3451,7 @@
       "type": "depute",
       "nom": "Hoffman",
       "prenom": "Emmanuelle",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Avocate",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/hoffman-emmanuelle-28149"
     },
@@ -3459,7 +3459,7 @@
       "type": "depute",
       "nom": "Maussion",
       "prenom": "Patricia",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Agricultrice",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/maussion-patricia-30989"
     },
@@ -3939,7 +3939,7 @@
       "type": "depute",
       "nom": "Le Nabour",
       "prenom": "Christine",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "Employée (secteur privé)",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/le-nabour-christine"
     },
@@ -3971,7 +3971,7 @@
       "type": "depute",
       "nom": "Le Grip",
       "prenom": "Constance",
-      "parti": "Ensemble ! (majorité présidentielle)",
+      "parti": "Alliance centriste",
       "profession": "Conseillère parlementaire",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/le-grip-constance"
     },
@@ -4067,7 +4067,7 @@
       "type": "depute",
       "nom": "Jordan",
       "prenom": "Édouard",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Inspecteur des finances publiques",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/jordan-edouard-30408"
     },
@@ -4403,7 +4403,7 @@
       "type": "depute",
       "nom": "Ludmann",
       "prenom": "Véronique",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "Directrice d'école",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/ludmann-veronique-30226"
     },
@@ -4643,7 +4643,7 @@
       "type": "depute",
       "nom": "Iordanoff",
       "prenom": "Jérémie",
-      "parti": null,
+      "parti": "Régions et peuples solidaires",
       "profession": "Artiste-peintre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/iordanoff-jeremie-24286"
     },
@@ -4659,7 +4659,7 @@
       "type": "depute",
       "nom": "Latrèche",
       "prenom": "Alim",
-      "parti": null,
+      "parti": "Ensemble ! (majorité présidentielle)",
       "profession": "Ingénieur-Cadre",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/latreche-alim-30276"
     },
