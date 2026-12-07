@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T13:06:25.725547+00:00",
+  "genere_le": "2026-12-07T14:55:18.061922+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -451,7 +451,7 @@
       "type": "depute",
       "nom": "Voynet",
       "prenom": "Dominique",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Médecin",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/voynet-dominique-8816"
     },
@@ -507,7 +507,7 @@
       "type": "depute",
       "nom": "Regol",
       "prenom": "Sandra",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "(85) - Personne diverse sans activité professionnelle de moins de 60 ans (sauf r",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/regol-sandra-24199"
     },
@@ -755,7 +755,7 @@
       "type": "depute",
       "nom": "Rey-Rinchet",
       "prenom": "Emeline",
-      "parti": null,
+      "parti": "Les Républicains",
       "profession": "Ostéopathe",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/rey-rinchet-emeline-30410"
     },
@@ -787,7 +787,7 @@
       "type": "depute",
       "nom": "Thierry",
       "prenom": "Nicolas",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Consultant en développement durable",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/thierry-nicolas"
     },
@@ -1123,7 +1123,7 @@
       "type": "depute",
       "nom": "Peytavie",
       "prenom": "Sébastien",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Profession intermédiaire de la santé et du travail social",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/peytavie-sebastien-24183"
     },
@@ -1243,7 +1243,7 @@
       "type": "depute",
       "nom": "Rimane",
       "prenom": "Davy",
-      "parti": "Mouvement de décolonisation et d'émancipation sociale",
+      "parti": "Non rattaché(s)",
       "profession": "Technicien",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/rimane-davy-24310"
     },
@@ -1251,7 +1251,7 @@
       "type": "depute",
       "nom": "Tomatis",
       "prenom": "Gabriel",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Sans profession déclarée",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/tomatis-gabriel-30409"
     },
@@ -1531,7 +1531,7 @@
       "type": "depute",
       "nom": "Paillat",
       "prenom": "Dominique",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "responsable d'usine",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/paillat-dominique-30988"
     },
@@ -1595,7 +1595,7 @@
       "type": "depute",
       "nom": "Tribuiani",
       "prenom": "Cyril",
-      "parti": null,
+      "parti": "Rassemblement national",
       "profession": "Agent d'assurances",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/tribuiani-cyril-30321"
     },
@@ -2027,7 +2027,7 @@
       "type": "depute",
       "nom": "Roumégas",
       "prenom": "Jean-Louis",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Enseignant 1er deg.- Professeur d'école",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/roumegas-jean-louis"
     },
@@ -2147,7 +2147,7 @@
       "type": "depute",
       "nom": "Reid Arbelot",
       "prenom": "Mereana",
-      "parti": "Tavini Huiraatira No Te Ao Ma'ohi - Front de libération de Polynésie",
+      "parti": "Péyi-A",
       "profession": "Ingénieur en chef du contrôle de la navigation aérienne",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/reid-arbelot-mereana-25728"
     },
@@ -2171,7 +2171,7 @@
       "type": "depute",
       "nom": "Taillé-Polian",
       "prenom": "Sophie",
-      "parti": null,
+      "parti": "Parti communiste français",
       "profession": "Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/taille-polian-sophie"
     },
@@ -2283,7 +2283,7 @@
       "type": "depute",
       "nom": "Pochon",
       "prenom": "Marie",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Responsable associative",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/pochon-marie-24145"
     },
@@ -2427,7 +2427,7 @@
       "type": "depute",
       "nom": "Tjibaou",
       "prenom": "Emmanuel",
-      "parti": "Non rattaché(s)",
+      "parti": "Régions et peuples solidaires",
       "profession": "(33) - Cadre de la fonction publique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/tjibaou-emmanuel-27467"
     },
@@ -2499,7 +2499,7 @@
       "type": "depute",
       "nom": "Tavernier",
       "prenom": "Boris",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/tavernier-boris-27461"
     },
@@ -2523,7 +2523,7 @@
       "type": "depute",
       "nom": "Pannier-Runacher",
       "prenom": "Agnès",
-      "parti": "Ensemble ! (majorité présidentielle)",
+      "parti": null,
       "profession": "Dirigeante d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/pannier-runacher-agnes"
     },
@@ -2675,7 +2675,7 @@
       "type": "depute",
       "nom": "Prud'homme",
       "prenom": "Loïc",
-      "parti": "La France Insoumise",
+      "parti": "Parti communiste français",
       "profession": "Fonctionnaire de catégorie B",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/prud-homme-loic"
     },
@@ -3611,7 +3611,7 @@
       "type": "depute",
       "nom": "Sebaihi",
       "prenom": "Sabrina",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Profession libérale",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/sebaihi-sabrina-24197"
     },
@@ -3739,7 +3739,7 @@
       "type": "depute",
       "nom": "Ozenne",
       "prenom": "Julie",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "(38) - Ingénieur et cadre technique d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/ozenne-julie-27478"
     },
@@ -4275,7 +4275,7 @@
       "type": "depute",
       "nom": "Raux",
       "prenom": "Jean-Claude",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/raux-jean-claude-24342"
     },
@@ -4323,7 +4323,7 @@
       "type": "depute",
       "nom": "Parmentier-Lecocq",
       "prenom": "Charlotte",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "Industriel-Chef d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/parmentier-lecocq-charlotte"
     },
@@ -4339,7 +4339,7 @@
       "type": "depute",
       "nom": "Sas",
       "prenom": "Eva",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Cadre supérieur du secteur privé",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/sas-eva"
     },
@@ -4395,7 +4395,7 @@
       "type": "depute",
       "nom": "Valentin",
       "prenom": "Antoine",
-      "parti": null,
+      "parti": "UDR - Union des Droites pour la République",
       "profession": "chef d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/valentin-antoine-30153"
     },
@@ -4651,7 +4651,7 @@
       "type": "depute",
       "nom": "Riotte",
       "prenom": "Emmanuel",
-      "parti": null,
+      "parti": "Horizons",
       "profession": "Retraité",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/riotte-emmanuel-11603"
     },
@@ -4827,7 +4827,7 @@
       "type": "depute",
       "nom": "Rousseau",
       "prenom": "Sandrine",
-      "parti": null,
+      "parti": "Les Écologistes",
       "profession": "Professeur, profession scientifique",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/rousseau-sandrine-24202"
     },

@@ -1,7 +1,7 @@
 {
-  "genere_le": "2026-12-06T13:06:33.151044+00:00",
+  "genere_le": "2026-12-07T14:55:28.877479+00:00",
   "note_methode": "Liste dérivée automatiquement des députés ayant une affiliation partisane connue (mandat PARPOL, source officielle Assemblée nationale) — jamais une sélection éditoriale. Le Sénat n'est pas inclus : sa donnée ne distingue pas l'affiliation partisane réelle du simple groupe parlementaire (cf. docs/DECISIONS.md section 9.1). Ordre alphabétique, jamais par taille. Les liens vers les programmes officiels sont recherchés manuellement un par un, jamais devinés — un parti sans lien l'affiche explicitement plutôt que de rester silencieusement vide. Dirigeant actuel : source Wikidata (pas une source officielle française — CNCCFP et ministère de l'Intérieur vérifiés, aucun n'expose cette donnée proprement, cf. pipeline/partis.py), récupéré en direct à chaque publication pour refléter un changement sans intervention manuelle. Aucune tendance politique (droite/gauche/centre/extrême) : même l'Arcom a cessé de classer les partis par courant depuis 2018, jugé trop clivant — cette appli fait le même choix. Comptes annuels et financement public : source CNCCFP (data.gouv.fr), comptes d'ensemble déclarés par chaque parti, aide publique détaillée par fraction — réinterrogé à chaque run, choisit automatiquement l'exercice le plus récent publié.",
-  "nb_deputes_non_inscrits": 26,
+  "nb_deputes_non_inscrits": 7,
   "source_url": "https://data.assemblee-nationale.fr/acteurs/deputes-en-exercice",
   "comptes_cnccfp_annee_exercice": 2024,
   "comptes_cnccfp_source_url": "https://static.data.gouv.fr/resources/comptes-des-partis-et-groupements-politiques/20260210-110641/comptes-partis-exercice-2024.csv",
@@ -104,7 +104,7 @@
     },
     {
       "nom": "Ensemble ! (majorité présidentielle)",
-      "nb_deputes": 119,
+      "nb_deputes": 118,
       "lien_programme_officiel": "https://ensemble-2024.fr/notre-projet",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": null,
@@ -133,7 +133,7 @@
     },
     {
       "nom": "Horizons",
-      "nb_deputes": 32,
+      "nb_deputes": 35,
       "lien_programme_officiel": "https://horizonsleparti.fr/",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": "Édouard Philippe",
@@ -152,7 +152,7 @@
     },
     {
       "nom": "La France Insoumise",
-      "nb_deputes": 67,
+      "nb_deputes": 66,
       "lien_programme_officiel": "https://programme.lafranceinsoumise.fr/",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": "Manuel Bompard",
@@ -171,7 +171,7 @@
     },
     {
       "nom": "Les Républicains",
-      "nb_deputes": 41,
+      "nb_deputes": 42,
       "lien_programme_officiel": "https://republicains.fr/nos-idees/",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": "Bruno Retailleau",
@@ -190,32 +190,13 @@
     },
     {
       "nom": "Les Écologistes",
-      "nb_deputes": 19,
+      "nb_deputes": 31,
       "lien_programme_officiel": null,
       "date_releve_lien": null,
       "dirigeant_nom": null,
       "dirigeant_wikipedia": null,
       "comptes_cnccfp": null,
       "territoire": null
-    },
-    {
-      "nom": "Mouvement de décolonisation et d'émancipation sociale",
-      "nb_deputes": 1,
-      "lien_programme_officiel": null,
-      "date_releve_lien": null,
-      "dirigeant_nom": null,
-      "dirigeant_wikipedia": null,
-      "comptes_cnccfp": {
-        "aide_publique_1ere_fraction": 70527,
-        "aide_publique_2nde_fraction": 0,
-        "autres_aides_publiques": 0,
-        "cotisations_adherents": 16979,
-        "dons_personnes_physiques": 0,
-        "total_produits": 87506,
-        "total_charges": 54297,
-        "excedent_ou_deficit": 33209
-      },
-      "territoire": "Guyane"
     },
     {
       "nom": "Non déclaré(s)",
@@ -229,7 +210,7 @@
     },
     {
       "nom": "Parti communiste français",
-      "nb_deputes": 15,
+      "nb_deputes": 17,
       "lien_programme_officiel": null,
       "date_releve_lien": null,
       "dirigeant_nom": null,
@@ -324,7 +305,7 @@
     },
     {
       "nom": "Péyi-A",
-      "nb_deputes": 2,
+      "nb_deputes": 3,
       "lien_programme_officiel": null,
       "date_releve_lien": null,
       "dirigeant_nom": "Jean-Philippe Nilor",
@@ -343,7 +324,7 @@
     },
     {
       "nom": "Rassemblement national",
-      "nb_deputes": 119,
+      "nb_deputes": 121,
       "lien_programme_officiel": "https://rassemblementnational.fr/legislatives-2024",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": null,
@@ -362,7 +343,7 @@
     },
     {
       "nom": "Régions et peuples solidaires",
-      "nb_deputes": 23,
+      "nb_deputes": 24,
       "lien_programme_officiel": null,
       "date_releve_lien": null,
       "dirigeant_nom": null,
@@ -418,27 +399,8 @@
       "territoire": "Polynésie française"
     },
     {
-      "nom": "Tavini Huiraatira No Te Ao Ma'ohi - Front de libération de Polynésie",
-      "nb_deputes": 1,
-      "lien_programme_officiel": "https://tavini-huiraatira.com/",
-      "date_releve_lien": "2026-08-09T00:00:00+00:00",
-      "dirigeant_nom": null,
-      "dirigeant_wikipedia": null,
-      "comptes_cnccfp": {
-        "aide_publique_1ere_fraction": 0,
-        "aide_publique_2nde_fraction": 0,
-        "autres_aides_publiques": 0,
-        "cotisations_adherents": 6704,
-        "dons_personnes_physiques": 1944,
-        "total_produits": 284887,
-        "total_charges": 172185,
-        "excedent_ou_deficit": 112702
-      },
-      "territoire": "Polynésie française"
-    },
-    {
       "nom": "UDR - Union des Droites pour la République",
-      "nb_deputes": 17,
+      "nb_deputes": 18,
       "lien_programme_officiel": "https://www.udr.fr/",
       "date_releve_lien": "2026-08-09T00:00:00+00:00",
       "dirigeant_nom": null,
