@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T17:53:24.117082+00:00",
+  "genere_le": "2026-12-10T19:26:08.530916+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -344,7 +344,7 @@
         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
         "@xsi:nil": "true"
       },
-      "uri_hatvp": "/tribun/resources/html/defautDeclarationActeur.html"
+      "uri_hatvp": null
     },
     {
       "type": "depute",
@@ -1735,7 +1735,7 @@
       "nom": "Martin (Gironde)",
       "prenom": "Alexandra",
       "parti": "Ensemble ! (majorité présidentielle)",
-      "profession": "Sans profession déclarée",
+      "profession": "Cadre des ressources humaines",
       "uri_hatvp": null
     },
     {

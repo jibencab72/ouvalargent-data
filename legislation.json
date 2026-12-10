@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T17:53:49.400762+00:00",
+  "genere_le": "2026-12-10T19:26:26.463285+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
@@ -121,6 +121,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/faire_payer_toute_amende_17e"
     },
     {
+      "uid": "DLR5L17N53140",
+      "titre": "Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2027-01-06T09:30:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140"
+    },
+    {
       "uid": "DLR5L17N54608",
       "titre": "La relance et la décentralisation du logement",
       "procedure": "Projet de loi ordinaire",
@@ -130,21 +139,12 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PJL_relance_decentralisation_logement_2"
     },
     {
-      "uid": "DLR5L17N53140",
-      "titre": "Projet de loi portant diverses dispositions d'adaptation au droit de l’Union européenne en matière économique, financière, environnementale, énergétique, d’information, de transport, de santé, d’agriculture et de pêche",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-15T16:30:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53140"
-    },
-    {
       "uid": "DLR5L17N54951",
       "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
       "procedure": "Projet de loi de financement de la sécurité sociale",
       "statut": "en_cours",
       "date_promulgation": null,
-      "derniere_activite": "2026-12-11T00:00:00.000+01:00",
+      "derniere_activite": "2026-12-14T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
     },
     {
@@ -193,6 +193,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L16N48687"
     },
     {
+      "uid": "DLR5L17N50731",
+      "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-10T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
+    },
+    {
       "uid": "DLR5L17N55184",
       "titre": "Faciliter le financement de la rénovation énergétique par les économies d'énergie",
       "procedure": "Proposition de loi ordinaire",
@@ -209,6 +218,24 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-10T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_la_protection_et_l_accompagnement_des_dirigeants_d_entreprises_confrontes_a_la_maladie_17e"
+    },
+    {
+      "uid": "DLR5L17N52977",
+      "titre": "Nationalisation d'ArcelorMittal France",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "rejetee",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-10T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/nationalisation_arcelormittal_2025"
+    },
+    {
+      "uid": "DLR5L16N46185",
+      "titre": "Charge fiscale de la pension alimentaire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-10T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/charge_fiscale_pension_alimentaire"
     },
     {
       "uid": "DLR5L17N55186",
@@ -229,6 +256,24 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instaurer_motion_censure_constructive_PPLC"
     },
     {
+      "uid": "DLR5L17N52744",
+      "titre": "Garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/gratuite_parkings_hopitaux_17e"
+    },
+    {
+      "uid": "DLR5L17N54629",
+      "titre": "Projet de loi de finances pour 2027",
+      "procedure": "Projet de loi de finances de l'année",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    },
+    {
       "uid": "DLR5L17N54372",
       "titre": "Projet de loi relatif à la protection des enfants",
       "procedure": "Projet de loi ordinaire",
@@ -236,6 +281,24 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-09T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/projet_de_loi_relatif_a_la_protection_des_enfants"
+    },
+    {
+      "uid": "DLR5L17N54696",
+      "titre": "Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme",
+      "procedure": "Projet de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54696"
+    },
+    {
+      "uid": "DLR5L17N55091",
+      "titre": "Abolir la chasse à courre, à cor et à cri",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "retiree",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_abolir_la_chasse_a_courre_a_cor_et_a_cri_17e"
     },
     {
       "uid": "DLR5L17N53279",
@@ -814,15 +877,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55122"
     },
     {
-      "uid": "DLR5L17N52977",
-      "titre": "Nationalisation d'ArcelorMittal France",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-02T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/nationalisation_arcelormittal_2025"
-    },
-    {
       "uid": "DLR5L17N55204",
       "titre": "Proposition de loi visant à instaurer des peines planchers pour les crimes et délits commis contre les membres de la force publique et les pompiers",
       "procedure": "Proposition de loi ordinaire",
@@ -866,15 +920,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-01T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55340"
-    },
-    {
-      "uid": "DLR5L16N46185",
-      "titre": "Charge fiscale de la pension alimentaire",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-01T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/charge_fiscale_pension_alimentaire"
     },
     {
       "uid": "DLR5L17N55071",
@@ -1129,15 +1174,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55314"
     },
     {
-      "uid": "DLR5L17N50731",
-      "titre": "Projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-24T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
-    },
-    {
       "uid": "DLR5L17N55294",
       "titre": "Renforcer les moyens d'action des maires et des sociétés d'aménagement foncier et d'établissement rural contre les installations illicites et les contournements du droit de préemption",
       "procedure": "Proposition de loi ordinaire",
@@ -1316,15 +1352,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-11-20T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55288"
-    },
-    {
-      "uid": "DLR5L17N54629",
-      "titre": "Projet de loi de finances pour 2027",
-      "procedure": "Projet de loi de finances de l'année",
-      "statut": "rejetee",
-      "date_promulgation": null,
-      "derniere_activite": "2026-11-19T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
     },
     {
       "uid": "DLR5L17N54718",
@@ -2603,15 +2630,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-10-13T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/proteger_enfants_publicite_produits_gras_sucres_sales_transformes_britannique_17e"
-    },
-    {
-      "uid": "DLR5L17N55091",
-      "titre": "Abolir la chasse à courre, à cor et à cri",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-10-13T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_abolir_la_chasse_a_courre_a_cor_et_a_cri_17e"
     },
     {
       "uid": "DLR5L17N55078",
@@ -4718,15 +4736,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-07-10T00:00:00.000+02:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/information_consommateurs_hexane_interdiction_progressive_17e"
-    },
-    {
-      "uid": "DLR5L17N54696",
-      "titre": "Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme",
-      "procedure": "Projet de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-07-09T00:00:00.000+02:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N54696"
     },
     {
       "uid": "DLR5L17N54666",
@@ -8885,15 +8894,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-01-29T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_participation_citoyenne_depense_publique_17e"
-    },
-    {
-      "uid": "DLR5L17N52744",
-      "titre": "Garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-01-29T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/gratuite_parkings_hopitaux_17e"
     },
     {
       "uid": "DLR5L17N51655",
