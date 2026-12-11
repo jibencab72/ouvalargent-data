@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-04T05:14:04.912527+00:00",
+  "genere_le": "2026-12-11T20:44:33.855555+00:00",
   "source": "api-lannuaire.service-public.fr (DILA, Premier ministre)",
   "prefets": [
     {
@@ -425,14 +425,14 @@
     {
       "code_departement": "973",
       "nom_departement": "Guyane",
-      "civilite": null,
-      "prenom": null,
-      "nom": null,
+      "civilite": "M.",
+      "prenom": "Laurent",
+      "nom": "LENOBLE",
       "fonction": "Préfet de la région Guyane, préfet de la Guyane",
-      "grade": null,
-      "lien_nomination_jorf": null,
-      "libelle_nomination_jorf": null,
-      "date_maj_source": "2026-12-03T09:00:09+00:00"
+      "grade": "administrateur de l'État hors classe",
+      "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055223167",
+      "libelle_nomination_jorf": "JORF n°0288 du 10 décembre 2026",
+      "date_maj_source": "2026-12-10T10:10:08+00:00"
     },
     {
       "code_departement": "68",
