@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-11T20:44:28.123030+00:00",
+  "genere_le": "2026-12-13T19:11:47.092874+00:00",
   "note_methode": "Statut calculé depuis la chaîne d'actes législatifs, pas un champ direct de la source : \"promulguee\" (acte de promulgation daté), \"rejetee\" (décision de rejet trouvée), \"retiree\" (initiative retirée), sinon \"en_cours\". Limite assumée : la procédure article 49.3 (\"considéré comme adopté/rejeté\") est traitée comme les décisions ordinaires, pas distinguée à part.",
   "source_url": "https://data.assemblee-nationale.fr/travaux-parlementaires/dossiers-legislatifs",
   "dossiers": [
@@ -148,6 +148,24 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/instances_representatives_francais_etablis_hors_France"
     },
     {
+      "uid": "DLR5L17N54629",
+      "titre": "Projet de loi de finances pour 2027",
+      "procedure": "Projet de loi de finances de l'année",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-16T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    },
+    {
+      "uid": "DLR5L17N54951",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
+      "procedure": "Projet de loi de financement de la sécurité sociale",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-16T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
+    },
+    {
       "uid": "DLR5L17N53699",
       "titre": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle",
       "procedure": "Proposition de loi ordinaire",
@@ -157,15 +175,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53699"
     },
     {
-      "uid": "DLR5L17N54629",
-      "titre": "Projet de loi de finances pour 2027",
-      "procedure": "Projet de loi de finances de l'année",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-14T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
-    },
-    {
       "uid": "DLR5L17N54445",
       "titre": "Moderniser et rééquilibrer le fonctionnement du titre-restaurant",
       "procedure": "Proposition de loi ordinaire",
@@ -173,15 +182,6 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-14T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/moderniser_fonctionnement_titre_restaurant_17e"
-    },
-    {
-      "uid": "DLR5L17N54951",
-      "titre": "Projet de loi de financement de la sécurité sociale pour 2027",
-      "procedure": "Projet de loi de financement de la sécurité sociale",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-14T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLFSS_2027"
     },
     {
       "uid": "DLR5L17N52743",
@@ -209,6 +209,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-11T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731"
+    },
+    {
+      "uid": "DLR5L17N54988",
+      "titre": "Renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-11T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_la_protection_et_l_accompagnement_des_dirigeants_d_entreprises_confrontes_a_la_maladie_17e"
     },
     {
       "uid": "DLR5L17N54778",
@@ -256,15 +265,6 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/faciliter_financement_renovation_energetique_economies_energies_17e"
     },
     {
-      "uid": "DLR5L17N54988",
-      "titre": "Renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
-      "procedure": "Proposition de loi ordinaire",
-      "statut": "en_cours",
-      "date_promulgation": null,
-      "derniere_activite": "2026-12-10T00:00:00.000+01:00",
-      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_renforcer_la_protection_et_l_accompagnement_des_dirigeants_d_entreprises_confrontes_a_la_maladie_17e"
-    },
-    {
       "uid": "DLR5L17N52977",
       "titre": "Nationalisation d'ArcelorMittal France",
       "procedure": "Proposition de loi ordinaire",
@@ -310,6 +310,15 @@
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/renforcer_conditionnalites_aide_publiques_entreprises_17e"
     },
     {
+      "uid": "DLR5L17N55400",
+      "titre": "Proposition de loi visant à créer un bail constitutif de droit réel unique afin de lever les freins juridiques, financiers et opérationnels qui ralentissent les projets immobiliers et l'aménagement du territoire",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55400"
+    },
+    {
       "uid": "DLR5L17N52744",
       "titre": "Garantir la gratuité des parkings des hôpitaux publics pour les patients, les visiteurs et les personnels sur leur temps de travail",
       "procedure": "Proposition de loi ordinaire",
@@ -353,6 +362,15 @@
       "date_promulgation": null,
       "derniere_activite": "2026-12-09T00:00:00.000+01:00",
       "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/_mettre_fin_au_devoir_conjugual_17e"
+    },
+    {
+      "uid": "DLR5L17N55399",
+      "titre": "Proposition de loi visant à encadrer la financiarisation de l'offre de soins et à garantir l'indépendance des professionnels de santé",
+      "procedure": "Proposition de loi ordinaire",
+      "statut": "en_cours",
+      "date_promulgation": null,
+      "derniere_activite": "2026-12-09T00:00:00.000+01:00",
+      "lien": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N55399"
     },
     {
       "uid": "DLR5L17N55378",

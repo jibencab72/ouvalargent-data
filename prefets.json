@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-11T20:44:33.855555+00:00",
+  "genere_le": "2026-12-13T19:11:53.730048+00:00",
   "source": "api-lannuaire.service-public.fr (DILA, Premier ministre)",
   "prefets": [
     {
@@ -1037,14 +1037,14 @@
     {
       "code_departement": "77",
       "nom_departement": "Seine-et-Marne",
-      "civilite": null,
-      "prenom": null,
-      "nom": null,
-      "fonction": "Préfet",
-      "grade": null,
-      "lien_nomination_jorf": null,
-      "libelle_nomination_jorf": null,
-      "date_maj_source": "2026-11-27T14:56:08+00:00"
+      "civilite": "Mme",
+      "prenom": "Muriel",
+      "nom": "NGUYEN",
+      "fonction": "Préfète",
+      "grade": "administratrice de l'État",
+      "lien_nomination_jorf": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053876296",
+      "libelle_nomination_jorf": "JORF n°0088 du 14 avril 2026",
+      "date_maj_source": "2026-12-11T14:28:07+00:00"
     },
     {
       "code_departement": "80",
