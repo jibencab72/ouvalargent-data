@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-10T19:26:08.530916+00:00",
+  "genere_le": "2026-12-17T11:08:00.362767+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -988,7 +988,7 @@
     },
     {
       "type": "depute",
-      "nom": "Gérard",
+      "nom": "Gerard",
       "prenom": "Éric",
       "parti": "Régions et peuples solidaires",
       "profession": "Pharmacien",
@@ -3806,7 +3806,7 @@
       "type": "depute",
       "nom": "Ricourt Vaginay",
       "prenom": "Sophie",
-      "parti": "UDR - Union des Droites pour la République",
+      "parti": null,
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/ricourt-vaginay-sophie"
     },

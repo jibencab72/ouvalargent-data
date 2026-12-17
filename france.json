@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-14T20:40:52.596761+00:00",
+  "genere_le": "2026-12-17T11:07:42.823002+00:00",
   "etat": {
     "annee_exercice": 2025,
     "label_source": "Projet de loi de finances 2025 (montants prévus, pas exécutés)",
@@ -194,19 +194,19 @@
     "label_source": "Comptes des communes, départements et régions (OFGL), budget principal",
     "source_url": "https://data.ofgl.fr/pages/accueil/",
     "total": {
-      "depenses_totales": 248192995077.72,
-      "depenses_fonctionnement": 178284473505.8,
-      "depenses_investissement": 69908521571.92,
-      "recettes_totales": 247509904363.22,
-      "dette": 144051077061.66
+      "depenses_totales": 248321148001.8,
+      "depenses_fonctionnement": 178369431842.86002,
+      "depenses_investissement": 69951716158.94,
+      "recettes_totales": 247634546310.68,
+      "dette": 144099013155.46002
     },
     "par_niveau": {
       "commune": {
-        "depenses_totales": 122322672367.89,
-        "depenses_fonctionnement": 83996078976.04,
-        "depenses_investissement": 38326593391.85,
-        "recettes_totales": 121076788948.95,
-        "dette": 68526174043.44
+        "depenses_totales": 122450825291.97,
+        "depenses_fonctionnement": 84081037313.1,
+        "depenses_investissement": 38369787978.87,
+        "recettes_totales": 121201430896.41,
+        "dette": 68574110137.24
       },
       "departement": {
         "depenses_totales": 84124260121.66,
