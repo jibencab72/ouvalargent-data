@@ -6,7 +6,7 @@
       "libelle": "moins de 100 habitants",
       "nb_communes": 3275,
       "moyennes_euros_par_habitant": {
-        "depenses_fonctionnement": 1298.9097598038575,
+        "depenses_fonctionnement": 1298.9097598038577,
         "recettes_fonctionnement": 1718.3203624573355,
         "depenses_investissement": 1042.4643604911814,
         "recettes_investissement": 619.3663259171908,
@@ -19,10 +19,10 @@
       "libelle": "100 à 199 habitants",
       "nb_communes": 5343,
       "moyennes_euros_par_habitant": {
-        "depenses_fonctionnement": 861.1452406035183,
+        "depenses_fonctionnement": 861.1452406035182,
         "recettes_fonctionnement": 1118.17870575588,
         "depenses_investissement": 641.0506894731105,
-        "recettes_investissement": 386.88130705382497,
+        "recettes_investissement": 386.8813070538249,
         "depenses_totales": 1502.1959300766289,
         "recettes_totales": 1505.0600128097049,
         "dette": 574.5481259436323
@@ -45,11 +45,11 @@
       "libelle": "200 à 499 habitants",
       "nb_communes": 9426,
       "moyennes_euros_par_habitant": {
-        "depenses_fonctionnement": 745.312966625008,
+        "depenses_fonctionnement": 745.3129666250079,
         "recettes_fonctionnement": 938.2280053575706,
         "depenses_investissement": 522.7794395020492,
         "recettes_investissement": 311.388738888668,
-        "depenses_totales": 1268.092406127057,
+        "depenses_totales": 1268.0924061270573,
         "recettes_totales": 1249.6167442462386,
         "dette": 514.7417596288221
       }
@@ -59,7 +59,7 @@
       "nb_communes": 11236,
       "moyennes_euros_par_habitant": {
         "depenses_fonctionnement": 758.4038885994348,
-        "recettes_fonctionnement": 940.2404285572616,
+        "recettes_fonctionnement": 940.2404285572613,
         "depenses_investissement": 493.3308064801687,
         "recettes_investissement": 292.1685485498135,
         "depenses_totales": 1251.7346950796036,
@@ -71,8 +71,8 @@
       "libelle": "2 000 à 3 499 habitants",
       "nb_communes": 2290,
       "moyennes_euros_par_habitant": {
-        "depenses_fonctionnement": 885.2566182727965,
-        "recettes_fonctionnement": 1080.7132167660384,
+        "depenses_fonctionnement": 885.2566182727966,
+        "recettes_fonctionnement": 1080.7132167660382,
         "depenses_investissement": 526.3220508063913,
         "recettes_investissement": 294.97352350126323,
         "depenses_totales": 1411.5786690791879,
@@ -110,7 +110,7 @@
       "libelle": "10 000 à 19 999 habitants",
       "nb_communes": 570,
       "moyennes_euros_par_habitant": {
-        "depenses_fonctionnement": 1250.9371611257664,
+        "depenses_fonctionnement": 1250.9371611257661,
         "recettes_fonctionnement": 1460.6745389844627,
         "depenses_investissement": 537.7617482988205,
         "recettes_investissement": 296.38479878795766,
@@ -126,7 +126,7 @@
         "depenses_fonctionnement": 1381.4356607299299,
         "recettes_fonctionnement": 1582.7902888773176,
         "depenses_investissement": 545.8224939952274,
-        "recettes_investissement": 317.60070560136586,
+        "recettes_investissement": 317.6007056013659,
         "depenses_totales": 1927.2581547251573,
         "recettes_totales": 1900.3909944786835,
         "dette": 968.7608113734899

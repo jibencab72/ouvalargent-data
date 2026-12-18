@@ -1,10 +1,10 @@
 {
-  "genere_le": "2026-10-08T16:13:19.079210+00:00",
+  "genere_le": "2026-12-18T10:41:26.151288+00:00",
   "source_url": "https://www.insee.fr/fr/statistiques/2830301",
-  "trimestre": "2026-T2",
-  "date_fin_trimestre": "2026-06-30",
-  "montant_milliards_euros": 3595.5249,
-  "pourcentage_pib": 118.954350364205,
-  "taux_estime_euros_par_seconde": 7579.908170533172,
+  "trimestre": "2026-T3",
+  "date_fin_trimestre": "2026-09-30",
+  "montant_milliards_euros": 3631.23059,
+  "pourcentage_pib": 119.638103386983,
+  "taux_estime_euros_par_seconde": 4705.843649355903,
   "note_methode": "Chiffre officiel : dette publique au sens de Maastricht, publiée par trimestre par l'INSEE (jamais quotidiennement — aucune \"dette du jour\" officielle n'existe). Le taux €/seconde est une ESTIMATION calculée à partir de la variation réellement mesurée entre les deux derniers trimestres connus, pas une donnée officielle — à afficher toujours clairement distingué du chiffre officiel."
 }
