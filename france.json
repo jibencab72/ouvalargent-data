@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-17T11:07:42.823002+00:00",
+  "genere_le": "2026-12-20T10:17:05.354188+00:00",
   "etat": {
     "annee_exercice": 2025,
     "label_source": "Projet de loi de finances 2025 (montants prévus, pas exécutés)",
@@ -197,7 +197,7 @@
       "depenses_totales": 248321148001.8,
       "depenses_fonctionnement": 178369431842.86002,
       "depenses_investissement": 69951716158.94,
-      "recettes_totales": 247634546310.68,
+      "recettes_totales": 247634546310.68002,
       "dette": 144099013155.46002
     },
     "par_niveau": {
@@ -219,7 +219,7 @@
         "depenses_totales": 41746062588.17,
         "depenses_fonctionnement": 25441345864.95,
         "depenses_investissement": 16304716723.220001,
-        "recettes_totales": 41784358129.42,
+        "recettes_totales": 41784358129.420006,
         "dette": 39094447347.560005
       }
     },
