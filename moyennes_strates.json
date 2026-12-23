@@ -7,7 +7,7 @@
       "nb_communes": 3275,
       "moyennes_euros_par_habitant": {
         "depenses_fonctionnement": 1298.9097598038577,
-        "recettes_fonctionnement": 1718.3203624573355,
+        "recettes_fonctionnement": 1718.3203624573352,
         "depenses_investissement": 1042.4643604911814,
         "recettes_investissement": 619.3663259171908,
         "depenses_totales": 2341.374120295039,
@@ -59,7 +59,7 @@
       "nb_communes": 11236,
       "moyennes_euros_par_habitant": {
         "depenses_fonctionnement": 758.4038885994348,
-        "recettes_fonctionnement": 940.2404285572613,
+        "recettes_fonctionnement": 940.2404285572616,
         "depenses_investissement": 493.3308064801687,
         "recettes_investissement": 292.1685485498135,
         "depenses_totales": 1251.7346950796036,
@@ -72,7 +72,7 @@
       "nb_communes": 2290,
       "moyennes_euros_par_habitant": {
         "depenses_fonctionnement": 885.2566182727966,
-        "recettes_fonctionnement": 1080.7132167660382,
+        "recettes_fonctionnement": 1080.7132167660384,
         "depenses_investissement": 526.3220508063913,
         "recettes_investissement": 294.97352350126323,
         "depenses_totales": 1411.5786690791879,
