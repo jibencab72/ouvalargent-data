@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-17T11:08:00.362767+00:00",
+  "genere_le": "2026-12-25T11:57:35.906872+00:00",
   "gouvernement_actuel": {
     "libelle": "LECORNU II",
     "date_debut": "2025-10-11"
@@ -992,7 +992,7 @@
       "prenom": "Éric",
       "parti": "Régions et peuples solidaires",
       "profession": "Pharmacien",
-      "uri_hatvp": "https://www.hatvp.fr/pages_nominatives/gerard-eric-4026"
+      "uri_hatvp": null
     },
     {
       "type": "depute",
